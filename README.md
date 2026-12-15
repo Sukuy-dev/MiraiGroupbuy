@@ -6,6 +6,8 @@ MiraiGroupbuy 所有资金流转、订单存储与消息推送均直接复用 Mi
 
 > 如果你想了解Mirai未来主题，请移步 **[Mirai 未来官网](https://www.miraisea.com)**
 
+**本文来自作者博客原文：https://www.sukuy.com/typecho-groupbuy-plugin**
+
 ## 插件下载
 
 [点我下载](https://pan.quark.cn/s/589b7e4b60f8)

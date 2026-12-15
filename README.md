@@ -8,8 +8,7 @@ MiraiGroupbuy 所有资金流转、订单存储与消息推送均直接复用 Mi
 
 ## 插件下载
 
-(https://pan.quark.cn/s/589b7e4b60f8)
-
+[点我下载](https://pan.quark.cn/s/589b7e4b60f8)
 
 ## 使用教程
 
